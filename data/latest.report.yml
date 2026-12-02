@@ -2,28 +2,28 @@ about:
   description: "Warp is an agentic development environment, born out of the terminal."
   license: AGPL-3.0
   homepage: https://warp.dev
-  head: 686a64a
+  head: e9e7f04
   archived: false
   latestVersion: "v0.2026.06.09.19.54.dev_00"
   latestRelease: "v0.2026.06.03.09.49.stable_00"
   latestPrerelease: "v0.2026.06.09.19.54.dev_00"
-  collectedAt: 2026-12-01T18:39:04Z
+  collectedAt: 2026-12-02T23:55:05Z
 timeline:
   created: 2021-07-08
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 2026-06-09
   lastRelease: 2026-06-03
   lastPrerelease: 2026-06-09
 popularity:
-  star: 66199
-  watcher: 335
-  fork: 5815
+  star: 66202
+  watcher: 334
+  fork: 5818
   release: 55
-  contributor: 182
-  pullRequest: 5632
-  issue: 11234
+  contributor: 183
+  pullRequest: 5644
+  issue: 11241
 language:
-  Rust: 70473240
+  Rust: 70614142
   Shell: 475882
   Python: 315167
   Objective-C: 145744
@@ -41,74 +41,74 @@ language:
   Makefile: 711
   Handlebars: 410
   RenderScript: 45
-totalBytes: 71724223
+totalBytes: 71865125
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
-    mergedPR: 128
-    openPR: 79
-    closedIssue: 5
-    openIssue: 78
-    commit: 128
+    mergedPR: 133
+    openPR: 81
+    closedIssue: 4
+    openIssue: 81
+    commit: 136
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
-    mergedPR: 268
-    openPR: 170
+    mergedPR: 273
+    openPR: 167
     closedIssue: 28
-    openIssue: 184
-    commit: 260
+    openIssue: 191
+    commit: 268
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
-    mergedPR: 441
-    openPR: 306
-    closedIssue: 56
-    openIssue: 287
-    commit: 438
+    mergedPR: 440
+    openPR: 298
+    closedIssue: 55
+    openIssue: 290
+    commit: 446
   last180d:
-    since: 2026-06-04
-    release: 7
-    mergedPR: 1744
-    openPR: 1151
-    closedIssue: 395
-    openIssue: 728
-    commit: 1742
+    since: 2026-06-05
+    release: 6
+    mergedPR: 1737
+    openPR: 1145
+    closedIssue: 390
+    openIssue: 724
+    commit: 1750
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 55
-    mergedPR: 2757
-    openPR: 1548
+    mergedPR: 2765
+    openPR: 1550
     closedIssue: 1540
-    openIssue: 1598
-    commit: 2742
+    openIssue: 1604
+    commit: 2750
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 55
-    mergedPR: 2762
-    openPR: 1548
-    closedIssue: 3270
-    openIssue: 2509
-    commit: 2752
+    mergedPR: 2770
+    openPR: 1550
+    closedIssue: 3268
+    openIssue: 2515
+    commit: 2760
 total:
   release: 55
-  mergedPR: 2787
-  openPR: 1549
+  mergedPR: 2795
+  openPR: 1551
   closedIssue: 7166
-  openIssue: 4068
-  commit: 2752
+  openIssue: 4075
+  commit: 2760
 ---
 path: /home/runner/.x-repo/github.com/warpdotdev/Warp
-collectedAt: 2026-12-01T18:39:39Z
+collectedAt: 2026-12-02T23:55:42Z
 loc:
   Rust:
-    code: 1556339
-    comments: 63586
-    blanks: 166199
-    files: 4301
+    code: 1559660
+    comments: 63606
+    blanks: 166466
+    files: 4304
   Json:
-    code: 33096
+    code: 33105
     comments: 0
     blanks: 2
     files: 185
@@ -118,7 +118,7 @@ loc:
     blanks: 1060
     files: 30
   Graphql:
-    code: 4592
+    code: 4594
     comments: 0
     blanks: 922
     files: 1
@@ -224,19 +224,19 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 68659
-    blanks: 23095
-    files: 690
+    comments: 68688
+    blanks: 23104
+    files: 691
   Text:
     code: 0
     comments: 7965
     blanks: 93
     files: 12
 total:
-  code: 1641584
-  comments: 237243
-  blanks: 203160
-  files: 6244
+  code: 1644916
+  comments: 237460
+  blanks: 203439
+  files: 6248
 ---
 
 ---
