@@ -14,11 +14,11 @@ x install Warp
 
 ## Code insight
 
-Total: **1,638,256** lines of code across **4610** files in the top 5 languages.
+Total: **1,638,873** lines of code across **4610** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,566,742 | 63,449 | 166,881 | 4302 |
+| Rust | 1,567,356 | 63,447 | 166,914 | 4302 |
 | Json | 33,111 | 0 | 2 | 185 |
 | Python | 5,998 | 384 | 1,060 | 30 |
 | Graphql | 4,624 | 1 | 927 | 1 |
@@ -33,26 +33,26 @@ Total: **1,638,256** lines of code across **4610** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2026.06.09.19.54.dev_00` (2026-06-03)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 
 ## Popularity
 
-- **Stars**: 66,277 · **Forks**: 5,831 · **Open issues**: 11,268 · **Contributors**: 184
+- **Stars**: 66,295 · **Forks**: 5,833 · **Open issues**: 11,270 · **Contributors**: 184
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 2832 · **Open PRs**: 1567 · **Closed issues**: 7172 · **Open issues**: 4096 · **Commits**: 2797
+- **Releases**: 55 · **Merged PRs**: 2837 · **Open PRs**: 1567 · **Closed issues**: 7174 · **Open issues**: 4096 · **Commits**: 2802
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 138 | 89 | 4 | 86 | 141 |
-| last60d | 2026-10-11 | 0 | 268 | 164 | 15 | 188 | 264 |
-| 90d | 2026-09-11 | 0 | 404 | 265 | 49 | 292 | 424 |
-| last180d | 2026-06-13 | 0 | 1667 | 1121 | 329 | 689 | 1693 |
-| 360d | 2025-12-15 | 55 | 2802 | 1566 | 1500 | 1618 | 2787 |
-| last720d | 2024-12-20 | 55 | 2807 | 1566 | 3246 | 2519 | 2797 |
+| 30d | 2026-11-11 | 0 | 135 | 88 | 5 | 84 | 146 |
+| last60d | 2026-10-12 | 0 | 268 | 159 | 16 | 184 | 269 |
+| 90d | 2026-09-12 | 0 | 406 | 261 | 49 | 293 | 429 |
+| last180d | 2026-06-14 | 0 | 1669 | 1119 | 327 | 687 | 1698 |
+| 360d | 2025-12-16 | 55 | 2807 | 1566 | 1499 | 1614 | 2792 |
+| last720d | 2024-12-21 | 55 | 2812 | 1566 | 3247 | 2517 | 2802 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for Warp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:30:14Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:34:52Z._
