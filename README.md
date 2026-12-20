@@ -33,26 +33,26 @@ Total: **1,647,557** lines of code across **4613** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2026.06.09.19.54.dev_00` (2026-06-03)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 
 ## Popularity
 
-- **Stars**: 66,358 · **Forks**: 5,837 · **Open issues**: 11,290 · **Contributors**: 185
+- **Stars**: 66,364 · **Forks**: 5,834 · **Open issues**: 11,290 · **Contributors**: 185
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 2877 · **Open PRs**: 1593 · **Closed issues**: 7176 · **Open issues**: 4114 · **Commits**: 2842
+- **Releases**: 55 · **Merged PRs**: 2878 · **Open PRs**: 1592 · **Closed issues**: 7176 · **Open issues**: 4114 · **Commits**: 2843
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 110 | 93 | 4 | 81 | 122 |
-| last60d | 2026-10-20 | 0 | 252 | 154 | 12 | 180 | 270 |
-| 90d | 2026-09-20 | 0 | 408 | 252 | 44 | 283 | 430 |
-| last180d | 2026-06-22 | 0 | 1599 | 1103 | 279 | 668 | 1644 |
-| 360d | 2025-12-24 | 55 | 2847 | 1592 | 1465 | 1623 | 2832 |
-| last720d | 2024-12-29 | 55 | 2850 | 1592 | 3234 | 2527 | 2842 |
+| 30d | 2026-11-20 | 0 | 104 | 90 | 4 | 79 | 123 |
+| last60d | 2026-10-21 | 0 | 237 | 151 | 11 | 174 | 271 |
+| 90d | 2026-09-21 | 0 | 405 | 250 | 43 | 281 | 431 |
+| last180d | 2026-06-23 | 0 | 1582 | 1096 | 276 | 665 | 1645 |
+| 360d | 2025-12-25 | 55 | 2848 | 1591 | 1464 | 1621 | 2833 |
+| last720d | 2024-12-30 | 55 | 2851 | 1591 | 3232 | 2527 | 2843 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for Warp lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:58:53Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:39:44Z._
