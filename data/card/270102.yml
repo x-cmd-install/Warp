@@ -1,0 +1,241 @@
+about:
+  description: "Warp is an agentic development environment, born out of the terminal."
+  license: AGPL-3.0
+  homepage: https://warp.dev
+  head: d449749
+  archived: false
+  latestVersion: "v0.2026.06.09.19.54.dev_00"
+  latestRelease: "v0.2026.06.03.09.49.stable_00"
+  latestPrerelease: "v0.2026.06.09.19.54.dev_00"
+  collectedAt: 2027-01-02T07:19:30Z
+timeline:
+  created: 2021-07-08
+  lastCommit: 2027-01-01
+  lastVersion: 2026-06-09
+  lastRelease: 2026-06-03
+  lastPrerelease: 2026-06-09
+popularity:
+  star: 66482
+  watcher: 334
+  fork: 5843
+  release: 55
+  contributor: 185
+  pullRequest: 5848
+  issue: 11318
+language:
+  Rust: 71182776
+  Shell: 468693
+  Python: 326395
+  Objective-C: 145744
+  PowerShell: 104634
+  HTML: 52633
+  JavaScript: 35236
+  Inno Setup: 27041
+  WGSL: 23290
+  Metal: 17100
+  Dockerfile: 12355
+  Nix: 10920
+  TypeScript: 3946
+  C: 1193
+  Makefile: 711
+  Handlebars: 410
+  RenderScript: 2
+totalBytes: 72413079
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 102
+    openPR: 72
+    closedIssue: 3
+    openIssue: 74
+    commit: 112
+  last60d:
+    since: 2026-11-03
+    release: 0
+    mergedPR: 247
+    openPR: 141
+    closedIssue: 7
+    openIssue: 154
+    commit: 268
+  last90d:
+    since: 2026-10-04
+    release: 0
+    mergedPR: 393
+    openPR: 226
+    closedIssue: 29
+    openIssue: 264
+    commit: 405
+  last180d:
+    since: 2026-07-06
+    release: 0
+    mergedPR: 1458
+    openPR: 1014
+    closedIssue: 213
+    openIssue: 631
+    commit: 1490
+  last360d:
+    since: 2026-01-07
+    release: 55
+    mergedPR: 2886
+    openPR: 1604
+    closedIssue: 1423
+    openIssue: 1630
+    commit: 2871
+  last720d:
+    since: 2025-01-12
+    release: 55
+    mergedPR: 2889
+    openPR: 1604
+    closedIssue: 3209
+    openIssue: 2539
+    commit: 2881
+total:
+  release: 55
+  mergedPR: 2916
+  openPR: 1605
+  closedIssue: 7180
+  openIssue: 4138
+  commit: 2881
+---
+path: /home/runner/.x-repo/github.com/warpdotdev/Warp
+collectedAt: 2027-01-02T07:20:24Z
+loc:
+  Rust:
+    code: 1574625
+    comments: 63517
+    blanks: 166973
+    files: 4282
+  Json:
+    code: 33148
+    comments: 0
+    blanks: 2
+    files: 186
+  Python:
+    code: 6279
+    comments: 382
+    blanks: 1081
+    files: 30
+  Graphql:
+    code: 4706
+    comments: 1
+    blanks: 937
+    files: 1
+  Toml:
+    code: 4337
+    comments: 308
+    blanks: 360
+    files: 91
+  Bash:
+    code: 3917
+    comments: 1051
+    blanks: 666
+    files: 50
+  TypeScript:
+    code: 3318
+    comments: 8104
+    blanks: 18
+    files: 2
+  Sh:
+    code: 3192
+    comments: 1826
+    blanks: 560
+    files: 23
+  ObjectiveC:
+    code: 2519
+    comments: 515
+    blanks: 554
+    files: 13
+  Svg:
+    code: 2420
+    comments: 2
+    blanks: 7
+    files: 424
+  PowerShell:
+    code: 1682
+    comments: 388
+    blanks: 270
+    files: 9
+  Sql:
+    code: 1139
+    comments: 139
+    blanks: 166
+    files: 282
+  Scheme:
+    code: 940
+    comments: 111
+    blanks: 201
+    files: 46
+  JavaScript:
+    code: 855
+    comments: 331
+    blanks: 120
+    files: 12
+  Protobuf:
+    code: 819
+    comments: 289
+    blanks: 158
+    files: 2
+  Html:
+    code: 740
+    comments: 9
+    blanks: 103
+    files: 3
+  Yaml:
+    code: 599
+    comments: 19
+    blanks: 36
+    files: 41
+  WGSL:
+    code: 353
+    comments: 115
+    blanks: 64
+    files: 3
+  Metal:
+    code: 283
+    comments: 71
+    blanks: 48
+    files: 1
+  CHeader:
+    code: 205
+    comments: 70
+    blanks: 56
+    files: 13
+  Dockerfile:
+    code: 181
+    comments: 57
+    blanks: 36
+    files: 3
+  Nix:
+    code: 59
+    comments: 247
+    blanks: 3
+    files: 1
+  Makefile:
+    code: 15
+    comments: 1
+    blanks: 4
+    files: 1
+  Handlebars:
+    code: 12
+    comments: 0
+    blanks: 3
+    files: 1
+  Markdown:
+    code: 0
+    comments: 67786
+    blanks: 23051
+    files: 686
+  Text:
+    code: 0
+    comments: 7965
+    blanks: 93
+    files: 12
+total:
+  code: 1660100
+  comments: 236220
+  blanks: 203869
+  files: 6218
+---
+
+---
